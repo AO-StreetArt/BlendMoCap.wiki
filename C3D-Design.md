@@ -1,0 +1,1 @@
+C3D is a format that imports an animated point cloud.  This is the design for transferring that data to an armature.
